@@ -2,8 +2,6 @@
 
 **Turn any software project into a clean, structured context document for LLMs.**
 
-Repository: <https://github.com/ayu-dash/pussy>
-
 Pussy scans a repository, detects its technologies, parses dependency manifests,
 reads Git metadata, and renders everything as Markdown or JSON — with strict
 security rules that keep secrets and binary files out of the output.
